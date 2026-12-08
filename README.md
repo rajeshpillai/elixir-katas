@@ -1,3 +1,5 @@
+> **This repository has moved to [algorisys-oss/elixir-katas](https://github.com/algorisys-oss/elixir-katas).** This copy is archived and no longer updated.
+
 # Elixir Katas
 
 An interactive learning platform for mastering Elixir and Phoenix LiveView through hands-on exercises. Built with Phoenix LiveView, featuring 85 core Elixir katas, 55 Phoenix Web katas, 20 Phoenix API katas, and 119 LiveView katas with live code editing, real-time compilation, and searchable/filterable index pages.
